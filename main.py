@@ -18,12 +18,10 @@ def convertFractionToBinary(num):
     seen = set() # for checking if there is infinite repeating remaining fraction
     while fraction != 0:
         digit = int(fraction // 1) # take the digit
-        print(f"Digit: {digit}")
 
         result = result + str(digit)
 
         fraction = round((fraction-digit), 10) #find remaining fraction, avoid floating-point precision situation
-        print(f"Remaining fraction: {fraction}")
 
         if fraction in seen:
             result = result + "..."
@@ -33,5 +31,3 @@ def convertFractionToBinary(num):
             fraction = fraction * 2 #repeatedly multiply by 2
 
     return result
-
-print(convertFractionToBinary(0.2))
