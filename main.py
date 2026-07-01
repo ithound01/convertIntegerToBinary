@@ -31,3 +31,5 @@ def convertFractionToBinary(num):
             fraction = fraction * 2 #repeatedly multiply by 2
 
     return result
+
+print('Test')
